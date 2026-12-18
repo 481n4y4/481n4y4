@@ -28,11 +28,11 @@ const kheira = {
 };
 ```
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack That I Used
 <div align="center"> <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,laravel,nuxt,go,vite,js,svelte,git,github&perline=6&theme=dark" /> </div>
 
 
-## 🏅 Certifications
+## 🏅 Interest
 
 - 🎓 **Network and Application Information Systems (SIJA)**  
 - 🤖 **AI & Machine Learning Enthusiast**  
