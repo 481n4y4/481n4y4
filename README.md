@@ -29,7 +29,7 @@ const kheira = {
 ```
 
 ## 🛠️ Tech Stack That I Used
-<div align="center"> <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,laravel,nuxt,go,vite,js,svelte,git,github&perline=6&theme=dark" /> </div>
+<div align="center"> <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,laravel,nuxt,go,vite,js,git,github&perline=6&theme=dark" /> </div>
 
 
 ## 🏅 Interest
